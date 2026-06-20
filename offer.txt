@@ -1,0 +1,13 @@
+Project: Government Tender Proof & Polish
+
+This is a generalized version of a real client project, turned into a reusable automation asset.
+
+You can adapt this project to:
+- Automate repetitive workflows
+- Integrate multiple tools and platforms
+- Build AI-assisted operations for your niche
+
+This draft can be turned into a polished digital product for the Spiffy store:
+- Clear value proposition
+- Installation / usage guide
+- Screenshots and examples
